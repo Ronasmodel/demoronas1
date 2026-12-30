@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ronasmodel | เอเจนซี่นายแบบและนางแบบ</title>
+<meta name="claude:search" content="หน้า landing page ของ Ronasmodel เอเจนซี่นายแบบนางแบบ ผู้ชมกรองดูการ์ดโมเดลตัวอย่าง อ่านบริการ และลองกรอกฟอร์มติดต่อได้ ใช้สีน้ำเงินโคบอลต์และชมพู">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f6fc;--ink:#15132e;--blue:#2436d9;--on:#ffffff;--pink:#ffa6c9;--line:#cfcfe6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#100f24;--ink:#eeedfb;--blue:#3446e8;--line:#34325a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#100f24;--ink:#eeedfb;--blue:#3446e8;--line:#34325a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 Anuphan,sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+.top{background:var(--blue);color:var(--on)}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:18px;padding-bottom:18px}
+nav a{text-decoration:none;margin-left:18px}
+h1,h2,.logo,.face{font-family:"Bodoni Moda",serif;line-height:1.1}
+h1{font-size:clamp(3rem,14vw,9rem);padding-top:48px;overflow-wrap:anywhere}
+.lead{max-width:34em;font-size:1.15rem;padding:16px 0 28px}
+.btn{display:inline-block;background:var(--pink);color:#15132e;border:0;padding:12px 28px;border-radius:99px;font:600 1rem Anuphan,sans-serif;text-decoration:none;cursor:pointer}
+.hero{padding-bottom:64px}
+section{padding-top:64px}
+h2{font-size:2.2rem;margin-bottom:20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 18px;font:inherit;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.face{aspect-ratio:3/4;display:grid;place-items:center;font-size:5rem;background:var(--blue);color:var(--pink)}
+.card:nth-child(even) .face{background:var(--pink);color:#15132e}
+.card b{display:block;margin-top:8px}
+.card[hidden]{display:none}
+dl div{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+dt{font-weight:600;font-size:1.2rem}
+form{display:grid;gap:12px;max-width:480px}
+input,textarea{width:100%;font:inherit;padding:10px 12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+footer{padding-top:64px;padding-bottom:28px}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="wrap"><strong class="logo">Ronasmodel</strong>
+    <div><a href="#models">โมเดล</a><a href="#services">บริการ</a><a href="#contact">ติดต่อ</a></div>
+  </nav>
+  <div class="wrap hero">
+    <h1>Ronas<br>model</h1>
+    <p class="lead">เอเจนซี่นายแบบและนางแบบ สำหรับงานโฆษณา แฟชั่น และอีเวนต์ บอกโจทย์ของคุณ แล้วเราช่วยคัดคนที่ใช่ให้</p>
+    <a class="btn" href="#contact">จองโมเดล</a>
+  </div>
+</header>
+<main class="wrap">
+  <section id="models">
+    <h2>โมเดลของเรา</h2>
+    <div class="filters">
+      <button data-f="all" aria-pressed="true">ทั้งหมด</button>
+      <button data-f="fashion" aria-pressed="false">แฟชั่น</button>
+      <button data-f="ads" aria-pressed="false">โฆษณา</button>
+      <button data-f="event" aria-pressed="false">อีเวนต์</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p><small>ข้อมูลโมเดลเป็นตัวอย่าง รอใส่รูปและรายละเอียดจริง</small></p>
+  </section>
+  <section id="services">
+    <h2>บริการ</h2>
+    <dl>
+      <div><dt>ถ่ายแบบแฟชั่น</dt><dd>ลุคบุ๊ก แคตตาล็อก และคอนเทนต์ของแบรนด์เสื้อผ้า</dd></div>
+      <div><dt>งานโฆษณา</dt><dd>ภาพนิ่งและวิดีโอสำหรับแคมเปญออนไลน์และสื่อทั่วไป</dd></div>
+      <div><dt>งานอีเวนต์</dt><dd>เดินแบบ เปิดตัวสินค้า และพริตตี้ประจำบูธ</dd></div>
+    </dl>
+  </section>
+  <section id="contact">
+    <h2>ติดต่อจองงาน</h2>
+    <form id="form">
+      <label>ชื่อ<input name="name" required></label>
+      <label>อีเมล<input name="email" type="email" required></label>
+      <label>รายละเอียดงาน<textarea name="msg" rows="4" required></textarea></label>
+      <button class="btn">ส่งข้อความ</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer class="wrap">© <span id="year"></span> Ronasmodel</footer>
+<script>
+const models=[['Mali','fashion','แฟชั่น'],['Tan','ads','โฆษณา'],['Praew','event','อีเวนต์'],['Krit','fashion','แฟชั่น'],['Nina','ads','โฆษณา'],['Boss','event','อีเวนต์']];
+const grid=document.getElementById('grid');
+grid.innerHTML=models.map(([n,t,l])=>`<article class="card" data-t="${t}"><div class="face" aria-hidden="true">${n[0]}</div><b>${n}</b>${l}</article>`).join('');
+const buttons=document.querySelectorAll('[data-f]');
+buttons.forEach(b=>b.onclick=()=>{
+  buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  grid.querySelectorAll('.card').forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.t!==b.dataset.f);
+});
+document.getElementById('form').onsubmit=e=>{
+  e.preventDefault();
+  document.getElementById('status').textContent='นี่เป็นฟอร์มตัวอย่าง ข้อความยังไม่ถูกส่ง ต้องเชื่อมต่อระบบรับข้อความก่อนใช้งานจริง';
+};
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
